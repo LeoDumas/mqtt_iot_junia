@@ -1,0 +1,8 @@
+{
+    "use_embedded_broker": true,
+    "broker_host": "127.0.0.1",
+    "broker_port": 1883,
+    "topic": "device/#",
+    "qos": 1,
+    "max_cache_items": 1000
+}
