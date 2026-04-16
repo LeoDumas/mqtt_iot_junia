@@ -12,7 +12,7 @@ A desktop dashboard for visualizing real-time sensor data (temperature, humidity
 ## Setup
 
 ```bash
-git clone (mettre à jours)
+git clone https://github.com/LeoDumas/mqtt_iot_junia.git
 cd mqtt_iot_junia
 cargo build --release
 cargo run --release
@@ -20,7 +20,7 @@ cargo run --release
 
 The app reads `settings.json` from the working directory on startup.
 
-## Configuration — `settings.json`
+## Configuration - `settings.json`
 
 ```json
 {
